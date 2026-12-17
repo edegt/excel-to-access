@@ -1,4 +1,4 @@
-﻿# Excel → Access
+⌄ **# Excel → Access**
 
 Конвертер Excel-книги в базу Microsoft Access (.accdb).
 
@@ -17,61 +17,16 @@
 ```powershell
 python -m pip install -r requirements.txt
 
-markdown
-
-Свернуть
-Копировать
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-⌄
-⌄
-⌄
-⌄
-markdown
-⌄
-# Excel → Access
-
-Конвертер Excel-книги в базу Microsoft Access (.accdb).
-
-Каждый лист книги становится таблицей. Имена полей, типы данных,
-первичные ключи и связи определяются автоматически по содержимому файла.
-
-## Требования
-
-- Windows
-- Python 3.10+
-- Microsoft Access Database Engine (ACE) той же разрядности, что и Python.
-  Для 64-битного Python нужен `accessdatabaseengine_X64.exe`.
-
-## Установка
+## Использование**
 
 ```powershell
-python -m pip install -r requirements.txt
-Использование
-powershell
 python excel_to_access.py "C:\путь\файл.xlsx"
 python excel_to_access.py "C:\путь\файл.xlsx" "C:\путь\база.accdb"
 
 Без второго аргумента база создаётся рядом с Excel-файлом с тем же именем.
 
 Сборка exe
-powershell
+```powershell
 python -m PyInstaller --clean --onefile --console --hidden-import openpyxl excel_to_access.py
 
 Готовый файл появится в dist\excel_to_access.exe.
